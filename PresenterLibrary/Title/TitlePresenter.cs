@@ -13,7 +13,7 @@ public sealed class TitlePresenter
 
     public void Initialize()
     {
-        _view.Title = "MorseMaster";
+        _view.Title = "MasterMorse";
         _view.GetStartedRequested += _openGuidebook;
     }
 }

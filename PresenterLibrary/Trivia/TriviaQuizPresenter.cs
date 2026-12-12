@@ -25,7 +25,7 @@ public sealed class TriviaQuizPresenter
 
     public bool Initialize()
     {
-        _view.Title = "MorseMaster - Quiz";
+        _view.Title = "MasterMorse - Quiz";
 
         try
         {
