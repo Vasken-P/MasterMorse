@@ -8,7 +8,7 @@ Beginners who want to actually *learn* Morse code (hobbyists, scouts, amateur ra
 
 ## Background
 
-Built in **12 hours at HackDécouverte 2026**. We were a team of four, but I ([@Vasken-P](https://github.com/Vasken-P)) was the only experienced programmer, so I built lots the app myself and filled in as team leader.
+Built in **12 hours at HackDécouverte 2026**. We were a team of four, but I ([@Vasken-P](https://github.com/Vasken-P)) was the only experienced programmer, so I built lots of the app myself and filled in as team leader.
 
 To ship a structured app in that time, I used a two-stage AI workflow. I wrote detailed requirements, one AI turned them into a precise implementation prompt, and a second AI implemented it under my close review. The architecture decisions (MVP, a shared model library, one presenter per feature) are mine.
 
