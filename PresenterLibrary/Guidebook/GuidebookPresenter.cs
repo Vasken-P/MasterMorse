@@ -22,7 +22,7 @@ public sealed class GuidebookPresenter
 
     public void Initialize()
     {
-        _view.Title = "MorseMaster - Guidebook";
+        _view.Title = "MasterMorse - Guidebook";
         var lessons = _contentProvider.GetLessons();
 
         if (lessons.Count == 0)

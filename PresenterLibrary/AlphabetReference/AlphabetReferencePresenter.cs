@@ -20,7 +20,7 @@ public sealed class AlphabetReferencePresenter
 
     public void Initialize()
     {
-        _view.Title = "MorseMaster - Alphabet reference";
+        _view.Title = "MasterMorse - Alphabet reference";
         _view.ModeSelected += ShowMode;
         _view.EntrySelected += PlayEntry;
         ShowMode(ReferenceMode.Alphabet);
