@@ -1,4 +1,4 @@
-# MorseMaster
+# MasterMorse
 
 MorseMaster aims to make learning Morse code accessible. It currently includes a beginner guidebook with lessons on dots and dashes, letter and number patterns, Morse timing, and a short practice question.
 
